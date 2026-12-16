@@ -1,20 +1,27 @@
 {
-  "_readme": "Edit this file to update the Open source section. Set published to true once a repo is public; the repo link then becomes clickable. demo: null shows a placeholder; otherwise {\"type\": \"gif\" | \"image\" | \"video\" | \"link\", \"url\": \"...\", \"alt\": \"...\"}. For type gif/image, put the file under assets/demos/ and give width/height to avoid layout shift.",
+  "_readme": "Edit this file to update the Open source section. Set published to true once a repo is public; the repo link then becomes clickable. demo: null shows a placeholder; otherwise {\"type\": \"gif\" | \"image\" | \"video\" | \"link\", \"url\": \"...\", \"alt\": \"...\", \"caption\": \"optional\"}. For type gif/image, put the file under assets/demos/ and give width/height to avoid layout shift.",
   "projects": [
     {
       "name": "cloud-cost-audit",
       "title": "Cloud cost audit",
-      "summary": "A read-only toolkit that maps where a cloud bill goes and ranks savings findings by estimated value, effort and risk.",
-      "stack": ["Python", "Azure", "AWS", "FinOps"],
+      "summary": "A read-only command-line tool that checks an Azure subscription or AWS account against 14 cost rules and produces a ranked savings report, with the assumption and the fix for each finding.",
+      "stack": ["Node.js", "JavaScript", "Azure SDK", "AWS SDK", "FinOps"],
       "repo": "https://github.com/Mahesh-vulnsecure/cloud-cost-audit",
       "published": false,
-      "demo": null
+      "demo": {
+        "type": "image",
+        "url": "assets/demos/cloud-cost-audit-report.png",
+        "width": 880,
+        "height": 495,
+        "alt": "Top of a sample cloud cost audit report: executive summary with estimated monthly saving, findings and quick wins, generated from synthetic data for a fictional company",
+        "caption": "Sample report from the built-in demo. Synthetic data for a fictional company."
+      }
     },
     {
       "name": "guarded-ops-agent",
       "title": "Guarded ops agent",
-      "summary": "An LLM operations agent limited to read-only tools, with sensitive-data masking, code-level guardrails and human approval before any change.",
-      "stack": ["Python", "LLM agents", "MCP", "Guardrails"],
+      "summary": "A reference operations agent that is safe to point at production signals: the model investigates through read-only, masked tools; a policy guard and a human decide what happens.",
+      "stack": ["TypeScript", "Node.js", "Claude Agent SDK", "MCP", "Zod"],
       "repo": "https://github.com/Mahesh-vulnsecure/guarded-ops-agent",
       "published": false,
       "demo": null
@@ -22,8 +29,8 @@
     {
       "name": "k8s-preview-environments",
       "title": "Kubernetes preview environments",
-      "summary": "An isolated environment for every feature branch, with automatic TLS, a live URL, health checks and clean-up of idle environments.",
-      "stack": ["Kubernetes", "Helm", "GitHub Actions", "Terraform"],
+      "summary": "A drop-in kit that gives every pull request its own isolated environment on any Kubernetes cluster, posts the URL on the PR and removes it when the PR closes or goes stale.",
+      "stack": ["Kubernetes", "Helm", "GitHub Actions", "kind"],
       "repo": "https://github.com/Mahesh-vulnsecure/k8s-preview-environments",
       "published": false,
       "demo": null

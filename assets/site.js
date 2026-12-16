@@ -64,7 +64,15 @@
     top.appendChild(el('h3', 'card__title', p.title));
     top.appendChild(el('span', 'badge', p.published ? 'Public' : 'In progress'));
     c.appendChild(top);
-    c.appendChild(media(p));
+    var m = media(p);
+    if (p.demo && p.demo.caption && m.classList.contains('oss__media--filled')) {
+      var fig = el('figure', 'oss__figure');
+      fig.appendChild(m);
+      fig.appendChild(el('figcaption', 'oss__caption', p.demo.caption));
+      c.appendChild(fig);
+    } else {
+      c.appendChild(m);
+    }
     c.appendChild(el('p', 'card__summary', p.summary));
 
     var tags = el('ul', 'tags');

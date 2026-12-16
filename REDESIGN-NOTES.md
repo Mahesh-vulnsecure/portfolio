@@ -48,7 +48,12 @@ Edit `data/open-source.json` and nothing else:
 - When a repo goes public, set `"published": true`. The repo link then becomes clickable. Until then the card shows the repo name with "repo opening soon" instead of a link that would 404. All three repos returned 404 when I checked.
 - For a demo GIF, put it in `assets/demos/` and set `"demo": {"type": "gif", "url": "assets/demos/x.gif", "alt": "...", "width": 1280, "height": 720}`.
 - For a hosted video or Loom link, use `{"type": "link", "url": "https://..."}`. For an `.mp4` or `.webm` file, use `"type": "video"`.
-- The one-line summaries are my placeholders, written from the project names and the brief. Replace them with each project's real summary once its README exists.
+- Summaries and stack tags come from each project's own README and `package.json` (read-only).
+  - cloud-cost-audit: Node.js/JavaScript CLI using the Azure and AWS SDKs, 14 rules.
+  - guarded-ops-agent: TypeScript, Claude Agent SDK, in-process MCP, Zod. It is still being built, so recheck its summary when it is done.
+  - k8s-preview-environments: Kubernetes, Helm, GitHub Actions, kind.
+- The cloud-cost-audit card image `assets/demos/cloud-cost-audit-report.png` is the top 1100×619 of that repo's `docs/report-screenshot.png`, scaled to 880×495 (126 KB instead of 298 KB). Its alt text and caption say the data is synthetic and the company fictional, so the dollar figures cannot be read as a client result.
+- k8s-preview-environments keeps the placeholder. Its only image, `docs/demo-kind-flow.svg`, is an animated terminal replay at 860×532 with 15 px text. At card width the text shrinks to about 5 px, and a still frame shows only part of the lines. A short GIF or video link would work better (`"type": "link"`).
 
 ## Content removed or changed, and why
 

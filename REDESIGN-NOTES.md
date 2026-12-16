@@ -62,7 +62,7 @@ Edit `data/open-source.json` and nothing else:
 | Phone number (contact box) | Rule: no phone number on the site. |
 | Phone number in the resume PDF | `Resume.pdf` was regenerated from the current resume HTML with the phone removed (headless Edge). The file name stays `Resume.pdf`, so existing links to it keep working. The old PDF was an older resume version. |
 | "I'm actively looking for roles…" | Replaced with "Open to interesting cloud and AI infrastructure work". |
-| Project "Berrystudio — CI/CD Pipeline & Deployment" | Named an employer product. Now "Two-minute build, scan and deploy pipeline", described as a pattern. |
+| A CI/CD project title | Named an employer product. Now "Two-minute build, scan and deploy pipeline", described as a pattern. |
 | Service-by-service private-endpoint layout (MySQL, Storage, ACR, Private DNS, jump server, Jenkins) | Too much detail about an employer's architecture. Now "Private Kubernetes platform behind a WAF", at pattern level. |
 | "Reduced environment setup time by ~90%" and "< 10 mins" | Kept. These figures are on the current resume. |
 | Projects "GitHub → GCP Deployment Automation", "XenServer Backup Script", "ETL Application & Tableau Server (Banking)" | Not on the current resume. The banking one hinted at a customer. Replaced by the current resume's projects (AI SRE platform, guarded LLM security agent, RAG memory). |

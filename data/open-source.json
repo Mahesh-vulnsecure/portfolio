@@ -23,7 +23,7 @@
       "summary": "A reference operations agent that is safe to point at production signals: the model investigates through read-only, masked tools; a policy guard and a human decide what happens.",
       "stack": ["TypeScript", "Node.js", "Claude Agent SDK", "MCP", "Zod"],
       "repo": "https://github.com/Mahesh-vulnsecure/guarded-ops-agent",
-      "published": false,
+      "published": true,
       "demo": null
     },
     {

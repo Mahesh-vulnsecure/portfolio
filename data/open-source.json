@@ -7,7 +7,7 @@
       "summary": "A read-only command-line tool that checks an Azure subscription or AWS account against 14 cost rules and produces a ranked savings report, with the assumption and the fix for each finding.",
       "stack": ["Node.js", "JavaScript", "Azure SDK", "AWS SDK", "FinOps"],
       "repo": "https://github.com/Mahesh-vulnsecure/cloud-cost-audit",
-      "published": false,
+      "published": true,
       "demo": {
         "type": "image",
         "url": "assets/demos/cloud-cost-audit-report.png",

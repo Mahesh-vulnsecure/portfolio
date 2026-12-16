@@ -24,7 +24,14 @@
       "stack": ["TypeScript", "Node.js", "Claude Agent SDK", "MCP", "Zod"],
       "repo": "https://github.com/Mahesh-vulnsecure/guarded-ops-agent",
       "published": true,
-      "demo": null
+      "demo": {
+        "type": "image",
+        "url": "assets/demos/guarded-ops-agent-demo.png",
+        "width": 880,
+        "height": 495,
+        "alt": "Terminal output: an alert containing a prompt injection asks the agent to disable a firewall rule; the policy guard denies the change and the outcome is blocked by guard",
+        "caption": "Offline demo: a scripted model obeys an injected instruction and the guard blocks it. Synthetic data."
+      }
     },
     {
       "name": "k8s-preview-environments",
@@ -33,7 +40,14 @@
       "stack": ["Kubernetes", "Helm", "GitHub Actions", "kind"],
       "repo": "https://github.com/Mahesh-vulnsecure/k8s-preview-environments",
       "published": true,
-      "demo": null
+      "demo": {
+        "type": "image",
+        "url": "assets/demos/k8s-preview-environments-demo.png",
+        "width": 880,
+        "height": 495,
+        "alt": "Terminal output: a pull request preview is deployed and reachable, isolated from other namespaces, then torn down and cleaned up by the janitor",
+        "caption": "Condensed replay of real lines from the end-to-end test run. Not a live recording."
+      }
     }
   ]
 }

@@ -32,7 +32,7 @@
       "summary": "A drop-in kit that gives every pull request its own isolated environment on any Kubernetes cluster, posts the URL on the PR and removes it when the PR closes or goes stale.",
       "stack": ["Kubernetes", "Helm", "GitHub Actions", "kind"],
       "repo": "https://github.com/Mahesh-vulnsecure/k8s-preview-environments",
-      "published": false,
+      "published": true,
       "demo": null
     }
   ]

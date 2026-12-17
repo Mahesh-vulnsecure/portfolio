@@ -1,5 +1,5 @@
 {
-  "_readme": "Edit this file to update the Open source section. Set published to true once a repo is public; the repo link then becomes clickable. demo: null shows a placeholder; otherwise {\"type\": \"gif\" | \"image\" | \"video\" | \"link\", \"url\": \"...\", \"alt\": \"...\", \"caption\": \"optional\"}. For type gif/image, put the file under assets/demos/ and give width/height to avoid layout shift.",
+  "_readme": "Edit this file to update the Open source section. Set published to true once a repo is public; the repo link then becomes clickable. demo: null shows a placeholder; otherwise {\"type\": \"gif\" | \"image\" | \"video\" | \"link\", \"url\": \"...\", \"alt\": \"...\", \"caption\": \"optional\"}. For type video, put an .mp4 under assets/videos/ and set poster to an image under assets/demos/. For type gif/image, put the file under assets/demos/ and give width/height to avoid layout shift.",
   "projects": [
     {
       "name": "cloud-cost-audit",
@@ -9,12 +9,13 @@
       "repo": "https://github.com/Mahesh-vulnsecure/cloud-cost-audit",
       "published": true,
       "demo": {
-        "type": "image",
-        "url": "assets/demos/cloud-cost-audit-report.png",
+        "type": "video",
+        "url": "assets/videos/cloud-cost-audit-demo.mp4",
+        "poster": "assets/demos/cloud-cost-audit-report.png",
         "width": 880,
         "height": 495,
         "alt": "Top of a sample cloud cost audit report: executive summary with estimated monthly saving, findings and quick wins, generated from synthetic data for a fictional company",
-        "caption": "Sample report from the built-in demo. Synthetic data for a fictional company."
+        "caption": "Two-minute narrated walkthrough of the built-in demo. Synthetic data for a fictional company."
       }
     },
     {
@@ -25,12 +26,13 @@
       "repo": "https://github.com/Mahesh-vulnsecure/guarded-ops-agent",
       "published": true,
       "demo": {
-        "type": "image",
-        "url": "assets/demos/guarded-ops-agent-demo.png",
+        "type": "video",
+        "url": "assets/videos/guarded-ops-agent-demo.mp4",
+        "poster": "assets/demos/guarded-ops-agent-demo.png",
         "width": 880,
         "height": 495,
         "alt": "Terminal output: an alert containing a prompt injection asks the agent to disable a firewall rule; the policy guard denies the change and the outcome is blocked by guard",
-        "caption": "Offline demo: a scripted model obeys an injected instruction and the guard blocks it. Synthetic data."
+        "caption": "Narrated walkthrough of the offline demo: a scripted model obeys an injected instruction and the guard blocks it. Synthetic data."
       }
     },
     {
@@ -41,12 +43,13 @@
       "repo": "https://github.com/Mahesh-vulnsecure/k8s-preview-environments",
       "published": true,
       "demo": {
-        "type": "image",
-        "url": "assets/demos/k8s-preview-environments-demo.png",
+        "type": "video",
+        "url": "assets/videos/k8s-preview-environments-live-demo.mp4",
+        "poster": "assets/demos/k8s-preview-environments-demo.png",
         "width": 880,
         "height": 495,
-        "alt": "Terminal output: a pull request preview is deployed and reachable, isolated from other namespaces, then torn down and cleaned up by the janitor",
-        "caption": "Condensed replay of real lines from the end-to-end test run. Not a live recording."
+        "alt": "Narrated video: two pull request previews deployed on a live cluster, isolated from each other, then torn down and cleaned up",
+        "caption": "Narrated recording of a live run on a managed Linode cluster, 16 December 2026. Waiting and typing time is shortened."
       }
     }
   ]

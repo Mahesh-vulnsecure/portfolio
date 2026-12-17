@@ -48,7 +48,9 @@
       box.appendChild(img);
     } else if (url && d.type === 'video' && /\.(mp4|webm)$/i.test(url)) {
       var v = el('video');
-      v.src = url; v.controls = true; v.muted = true; v.playsInline = true; v.preload = 'none';
+      v.src = url; v.controls = true; v.playsInline = true; v.preload = 'none';
+      var poster = safeUrl(d.poster); if (poster) v.poster = poster;
+      if (d.width && d.height) { v.width = d.width; v.height = d.height; }
       v.setAttribute('aria-label', d.alt || (p.title + ' demo video'));
       box.classList.add('oss__media--filled');
       box.appendChild(v);

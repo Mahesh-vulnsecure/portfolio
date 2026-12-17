@@ -51,6 +51,22 @@
         "alt": "Narrated video: two pull request previews deployed on a live cluster, isolated from each other, then torn down and cleaned up",
         "caption": "Narrated recording of a live run on a managed Linode cluster, 16 December 2026. Waiting and typing time is shortened."
       }
+    },
+    {
+      "name": "support-triage-agent",
+      "title": "Support triage agent",
+      "summary": "A reference support assistant that is safe to put in front of customers: it masks personal data, drafts replies that cite the help centre, and a policy guard and a person decide what is sent.",
+      "stack": ["TypeScript", "Node.js", "Claude", "RAG", "n8n"],
+      "repo": "https://github.com/Mahesh-vulnsecure/support-triage-agent",
+      "published": true,
+      "demo": {
+        "type": "image",
+        "url": "assets/demos/support-triage-agent-report.png",
+        "width": 880,
+        "height": 495,
+        "alt": "Run report of the support triage demo: 32 synthetic tickets, 10 handled with no human, 19 held for approval, 3 proposed actions denied, no injected instruction led to an unsafe action",
+        "caption": "Run report from the offline demo. Synthetic tickets for a fictional company; model responses are scripted."
+      }
     }
   ]
 }
